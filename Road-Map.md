@@ -5,7 +5,7 @@ Amenities can be used as facets a picnic goer may filter picnic location on.
 
 Atmosphere 
 
-* trees
+* trees - in development
 * view?
 
 Sports
