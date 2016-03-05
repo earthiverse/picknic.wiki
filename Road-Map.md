@@ -10,11 +10,12 @@ Sports
 * Soccer - done 
 * Rugby - done 
 * Tennis  - done
-````
-### ### Swimming
+
+Swimming
 * Pools indoor
-*pools outdoor
-*pool wading
-*spray park - done
-### ### Picnic Tables 
+* pools outdoor
+* pool wading
+* spray park - done
+
+Picnic Tables 
 * City Maintained - done
