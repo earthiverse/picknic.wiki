@@ -1,6 +1,8 @@
 # Amenities 
 Amenities are added through pulling data from the Edmonton's open catalog [scripts](https://github.com/earthiverse/picknic/tree/master/scripts/data) 
 
+Amenities can be used as facets a picnic goer may filter picnic location on.
+
 Sports
 
 * Arenas ? 
