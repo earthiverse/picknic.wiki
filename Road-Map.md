@@ -1,4 +1,5 @@
 ## Amenities 
+Amenities are added through pulling data from the Edmonton's open catalog [scripts](https://github.com/earthiverse/picknic/tree/master/scripts/data) 
 	Sports
 		Arenas ? 
 		Ball Diamonds - done 
