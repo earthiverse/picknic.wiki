@@ -3,6 +3,11 @@ Amenities are added through pulling data from the Edmonton's open catalog [scrip
 
 Amenities can be used as facets a picnic goer may filter picnic location on.
 
+Atmosphere 
+
+* trees
+* view?
+
 Sports
 
 * Arenas ? 
